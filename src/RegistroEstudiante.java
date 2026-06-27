@@ -3,14 +3,16 @@ public class RegistroEstudiante {
     private int edad;
     private String matricula;
     private String carrera;
+    private int  Semestre;
 
     public RegistroEstudiante() {
     }
-    public RegistroEstudiante(String nombre,int edad,String matricula,String carrera){
+    public RegistroEstudiante(String nombre,int edad,String matricula,String carrera,int Semestre){
         this.nombre =nombre;
         this.edad=edad;
         this.matricula=matricula;
         this.carrera=carrera;
+        this.Semestre=Semestre;
     }
     public  String getNombre(){
         return nombre;
@@ -41,5 +43,13 @@ public class RegistroEstudiante {
 
     public void setCarrera(String carrera) {
         this.carrera = carrera;
+
+    }
+    public int getSemestre(){
+        return Semestre;
+    }
+
+    public void setSemestre(int semestre) {
+        Semestre = semestre;
     }
 }
