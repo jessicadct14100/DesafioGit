@@ -22,6 +22,7 @@ public class Main {
        System.out.print("Carrera:");
        estudiante.setCarrera(teclado.nextLine());
 
+       // Se da el estatus del estudiante:
        System.out.println("====Datos del estudiantes");
        System.out.println("Nombre:" + estudiante.getNombre());
        System.out.println("Edad:"+ estudiante.getEdad());
