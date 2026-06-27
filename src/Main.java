@@ -28,7 +28,7 @@ public class Main {
        System.out.println("Edad:"+ estudiante.getEdad());
        System.out.println("Matricula:"+ estudiante.getMatricula());
        System.out.println("Carrera:"+ estudiante.getCarrera());
-       if (estudiante.getEdad() >=8){
+       if (estudiante.getEdad() >=18){
            System.out.println("Es mayor de edad.");
        }
        else {
